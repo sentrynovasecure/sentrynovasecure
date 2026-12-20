@@ -1,16 +1,13 @@
-## Hi there 👋
+# Nel Delhez
 
-<!--
-**sentrynovasecure/sentrynovasecure** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT/OT Cybersecurity Specialist · Co-founder, TechBusiness**
 
-Here are some ideas to get you started:
+[Portfolio](https://sentrynovasecure.github.io/Nel_Portfolio/) · [TechBusiness](https://www.techbusiness.be/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## À propos
+
+Je travaille en cybersécurité IT/OT, avec un focus sur les réseaux industriels et la supervision. Je suis aussi cofondateur de TechBusiness, où j’aide les entreprises à adopter l’IA et l’automatisation en fonction de leurs besoins, avec la sécurité dès le départ.
+
+## About
+
+I work in IT/OT cybersecurity, focusing on industrial networks and security monitoring. I also co-founded TechBusiness, where I help businesses adopt AI and automation based on what they need, with security built in from the start.
